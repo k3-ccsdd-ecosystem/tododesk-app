@@ -1,0 +1,56 @@
+{
+  "name": "app",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": ".vite/build/main.cjs",
+  "engines": {
+    "node": ">=24.15"
+  },
+  "config": {
+    "forge": "./scripts/electron/forge.config.ts"
+  },
+  "scripts": {
+    "dev": "vite",
+    "dev:storage": "vite --mode storage",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "electron-forge start",
+    "package": "electron-forge package",
+    "lint": "biome check . && node scripts/check-design-values.ts",
+    "check:design": "node scripts/check-design-values.ts",
+    "format": "biome check --write .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "e2e": "node scripts/e2e.ts"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.9",
+    "@electron-forge/cli": "8.1.2",
+    "@electron-forge/plugin-fuses": "8.1.2",
+    "@electron-forge/plugin-vite": "8.1.2",
+    "@electron-forge/shared-types": "8.1.2",
+    "@electron/fuses": "2.1.3",
+    "@playwright/test": "1.65.1",
+    "@testing-library/dom": "10.4.2",
+    "@testing-library/react": "16.3.3",
+    "@testing-library/user-event": "14.6.13",
+    "@types/node": "24.19.4",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.0",
+    "electron": "45.8.2",
+    "jsdom": "31.0.1",
+    "playwright-bdd": "9.2.1",
+    "typescript": "5.9.3",
+    "vite": "8.4.0",
+    "vitest": "4.1.12"
+  },
+  "overrides": {
+    "node-gyp": "13.2.0"
+  }
+}
