@@ -1,0 +1,15 @@
+# データ要求一覧: 個人用 ToDo アプリ
+
+## 参照元
+
+- `docs/03-ui/screens/`
+- `docs/03-ui/evaluation.md`
+
+## データ要求一覧
+
+| ID | 画面 | 種別 | データ | 項目 | 出所 |
+|---|---|---|---|---|---|
+| DRQ-1 | SCR-1 | 取得 | タスク | taskTitle, done | US-1-AC1, US-1-AC2, US-2-AC1, US-3-AC1, US-3-AC2 |
+| DRQ-2 | SCR-1 | 作成 | タスク | taskTitle | US-2-AC1, US-2-AC2, US-2-AC3 |
+| DRQ-3 | SCR-1 | 更新 | タスク | done | US-3-AC1, US-3-AC2 |
+| DRQ-4 | SCR-1 | 削除 | タスク | — | US-4-AC1, US-4-AC2 |
