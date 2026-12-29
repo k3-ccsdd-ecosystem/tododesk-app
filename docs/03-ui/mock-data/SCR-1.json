@@ -1,0 +1,27 @@
+{
+  "screen": "SCR-1",
+  "sources": ["docs/03-ui/screens/SCR-1.md"],
+  "states": {
+    "タスクが 2 件ある": {
+      "tasks": [
+        { "taskTitle": "牛乳を買う", "done": false },
+        { "taskTitle": "部屋を掃除する", "done": false }
+      ]
+    },
+    "タスクが 1 件ある": {
+      "tasks": [{ "taskTitle": "牛乳を買う", "done": false }]
+    },
+    "タスクが 1 件も無い": {
+      "tasks": []
+    },
+    "完了していないタスクが 1 件ある": {
+      "tasks": [{ "taskTitle": "牛乳を買う", "done": false }]
+    },
+    "完了していないタスクが 2 件ある": {
+      "tasks": [
+        { "taskTitle": "牛乳を買う", "done": false },
+        { "taskTitle": "部屋を掃除する", "done": false }
+      ]
+    }
+  }
+}
