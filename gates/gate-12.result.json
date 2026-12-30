@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "tool": {
+    "name": "gate-checker",
+    "version": "0.1.0"
+  },
+  "stage": 12,
+  "gate": "GATE-12",
+  "title": "リリース判定",
+  "mode": "artifacts",
+  "checkedAt": "2026-12-30T02:43:20.437Z",
+  "commit": "c018e5df87cd392492ee220498cf8dd9cacdba37",
+  "dirty": false,
+  "rules": "stage-12.json",
+  "passed": true,
+  "artifactsPassed": true,
+  "decision": null,
+  "summary": {
+    "checks": 10,
+    "failed": 0,
+    "skipped": 2,
+    "errors": 0,
+    "warnings": 0
+  },
+  "checks": [
+    {
+      "id": "previous",
+      "title": "前の段階",
+      "status": "pass",
+      "findings": []
+    },
+    {
+      "id": "inputs:3-2",
+      "title": "3-2 入力記録",
+      "subitem": "3-2",
+      "target": "docs/03-ui/inputs.md",
+      "status": "pass",
+      "findings": []
+    },
+    {
+      "id": "inputs:7-2",
+      "title": "7-2 入力記録",
+      "subitem": "7-2",
+      "target": "docs/07-nfr/inputs.md",
+      "status": "pass",
+      "findings": []
+    },
+    {
+      "id": "artifact:plan",
+      "title": "12-1 リリース計画",
+      "subitem": "12-1",
+      "target": "docs/12-release/plan.md",
+      "status": "pass",
+      "findings": []
+    },
+    {
+      "id": "artifact:release-record",
+      "title": "12-3 リリース記録",
+      "subitem": "12-3",
+      "target": "docs/12-release/release-record.md",
+      "status": "skip",
+      "findings": [],
+      "reason": "判定の後に作る成果物で、ファイルが無い"
+    },
+    {
+      "id": "release:release-commit",
+      "title": "12-3 ビルドしたコミットの判定",
+      "subitem": "12-3",
+      "target": "docs/12-release/release-record.md",
+      "status": "skip",
+      "findings": [],
+      "reason": "判定の後に作る成果物で、ファイルが無い"
+    },
+    {
+      "id": "ids:format",
+      "title": "ID の形式",
+      "status": "pass",
+      "findings": []
+    },
+    {
+      "id": "ids:duplicate",
+      "title": "ID の重複",
+      "status": "pass",
+      "findings": []
+    },
+    {
+      "id": "ids:unresolved",
+      "title": "ID 参照の解決",
+      "status": "pass",
+      "findings": []
+    },
+    {
+      "id": "coverage:mvp-scope",
+      "title": "全 MVP ストーリーが範囲にある",
+      "status": "pass",
+      "findings": []
+    }
+  ],
+  "ids": {
+    "NFR": [
+      "NFR-1",
+      "NFR-2",
+      "NFR-3",
+      "NFR-4",
+      "NFR-5",
+      "NFR-6",
+      "NFR-7",
+      "NFR-8",
+      "NFR-9"
+    ]
+  }
+}
